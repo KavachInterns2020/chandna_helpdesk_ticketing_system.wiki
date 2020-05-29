@@ -1,4 +1,4 @@
-# Use Case Diagram Description
+# Use Case Diagram
 
 This Use case diagram is a graphical depiction of interactions among  the elements of Helpdesk Ticketing System.
 The main actors are: Client,Technician,System User, Helpdesk Operator,who performs Creating a ticket,Receive updates,Check the status, manage issue,manage helpdesk,manage user,manage tickets,manage clients,view ticket,complete ticket,search client, etc.
@@ -14,5 +14,5 @@ The main actors are: Client,Technician,System User, Helpdesk Operator,who perfor
 ### 3. Helpdesk Operator: 
               Use Cses for HelpDesk Operator are Manage issues,manage Helpdesk, Mnage User.
 
-4. Technician: 
+### 4. Technician: 
               Use Cases are View ticket, Complete Ticket, Search Client.
